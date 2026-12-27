@@ -58,7 +58,7 @@ Windows 11 で確認しています。Windows 10 でも標準の機能だけで�
 
 `.ps1` は BOM 付き UTF-8 で保存してください。BOM がないと、Windows PowerShell 5.1 で日本語が化けて動きません。
 
-[Claude Code](https://claude.com/claude-code) を使って作りました。
+[Claude Code](https://claude.com/claude-code) を使って作りました。作った経緯は [note の記事](https://note.com/9andmoai/n/n627fd28a8dda)に書いています。
 
 ## English
 
